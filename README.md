@@ -1168,7 +1168,6 @@ Cognivault is built using and inspired by the following technologies and develop
 * **Express.js** — backend REST gateway
 * **Web Speech API** — browser-based speech recognition
 * **Web Audio API** — procedural audio generation
-* **HTML Canvas** — real-time visualizations
 * **Lucide Icons** — interface iconography
 
 ---
